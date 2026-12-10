@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #0b0f14; color: #d7e0ea;
+  font-family: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace;
+}
+header { padding: 10px 22px 2px; }
+h1 { margin: 0; font-size: 28px; letter-spacing: 4px; color: #f2c14e; }
+.sub { margin: 2px 0 0; color: #8fa3b8; font-size: 14px; }
+main { display: flex; gap: 16px; padding: 8px 22px 14px; align-items: flex-start; }
+#stage { position: relative; background: #10161f; border: 1px solid #2a3646; padding: 10px 14px; }
+#banner { min-height: 22px; font-size: 15px; font-weight: bold; color: #7fd4ff; letter-spacing: 1px; }
+#banner.changed { color: #ff9d5c; }
+#map { margin: 4px 0; font-size: 17px; line-height: 1.18; letter-spacing: 1px; }
+#log { min-height: 58px; font-size: 14px; color: #a9bccd; border-top: 1px solid #2a3646; padding-top: 7px; }
+#log b { color: #f2c14e; }
+#overlay {
+  position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%);
+  width: 560px; max-width: 92%; background: rgba(8, 12, 18, 0.96);
+  border: 2px solid #f2c14e; padding: 18px 22px; font-size: 16px; line-height: 1.45;
+}
+#overlay h2 { margin: 0 0 8px; font-size: 22px; color: #f2c14e; letter-spacing: 2px; }
+#overlay .choice { margin: 7px 0; }
+#overlay .choice b { color: #7fd4ff; }
+#overlay .dim { color: #8fa3b8; }
+#panel { width: 448px; background: #10161f; border: 1px solid #2a3646; padding: 10px 16px; font-size: 15px; }
+#panel .row { display: flex; gap: 10px; padding: 5px 0; border-bottom: 1px solid #223041; }
+#panel .row span { flex: 0 0 104px; color: #8fa3b8; font-size: 13px; letter-spacing: 1px; padding-top: 2px; }
+#panel .row b { font-weight: normal; }
+#panel .clue b { color: #ffe9a8; }
+#legend, #keys { margin-top: 8px; color: #a9bccd; font-size: 14px; line-height: 1.45; }
+#legend p, #keys p { margin: 2px 0; }
+#legend i { font-style: normal; font-weight: bold; }
+#credits { margin-top: 9px; color: #6e8199; font-size: 13px; }
+.at { color: #ffffff; background: #b7791f; }
+.gear { color: #7fd4ff; }
+.quest { color: #f2c14e; }
+.exit { color: #8be28b; }
+.haz { color: #ff7a7a; }
+.foe { color: #ff5c5c; }
+.food { color: #8be28b; }
+.tree { color: #4f9d69; }
+.rock { color: #7d8ea3; }
+.snow { color: #cfe8ff; }
+.floor { color: #46586c; }
+.digit { color: #f2c14e; font-weight: bold; }

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — The ASCII Roguelike</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>WHEN THE MOUNTAIN CALLS</h1>
+  <p class="sub">the ASCII roguelike &middot; nine regions, one quest, and the way back is not the way you came &middot; art: original ASCII drawn in code, no external assets</p>
+</header>
+<main>
+  <section id="stage">
+    <div id="banner"></div>
+    <pre id="map" aria-label="ASCII map of the mountain pass"></pre>
+    <div id="log"></div>
+    <div id="overlay" hidden></div>
+  </section>
+  <aside id="panel">
+    <div class="row"><span>SEED</span><b id="p-seed"></b></div>
+    <div class="row"><span>REGION</span><b id="p-region"></b></div>
+    <div class="row"><span>QUEST</span><b id="p-quest"></b></div>
+    <div class="row clue"><span>CLUE</span><b id="p-clue"></b></div>
+    <div class="row"><span>GEAR</span><b id="p-gear"></b></div>
+    <div class="row"><span>NEXT GATE</span><b id="p-gate"></b></div>
+    <div class="row"><span>HP / FOOD / TURNS</span><b id="p-stats"></b></div>
+    <div id="legend">
+      <p><i class="at">@</i> you &nbsp;<i class="gear">!</i> gear &nbsp;<i class="quest">*</i> quest &nbsp;<i class="exit">&gt;</i> way home</p>
+      <p><i class="haz">~ % &amp; : = )</i> hazards — gear opens them</p>
+      <p><i class="foe">w g B W M</i> wolf, goat, bear, wraith, beast</p>
+      <p><i class="food">+</i> rations &nbsp;<i class="tree">T</i> pine &nbsp;<i class="rock"># ^</i> rock &nbsp;<i class="snow">s X</i> drift / avalanche</p>
+    </div>
+    <div id="keys">
+      <p><b>Move</b> arrows / WASD / HJKL &nbsp; <b>Wait</b> .</p>
+      <p><b>Encounter</b> 1 fight &middot; 2 flee &middot; 3 use gear &middot; 4 throw food</p>
+      <p><b>R</b> restart seed &nbsp; <b>N</b> new seed</p>
+    </div>
+    <p id="credits">Art: original ASCII drawn in code. No external assets or libraries.</p>
+  </aside>
+</main>
+<script src="world.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
